@@ -1,0 +1,6 @@
+@TestPgasol_HostAddress = http://localhost:5128
+
+GET {{TestPgasol_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
